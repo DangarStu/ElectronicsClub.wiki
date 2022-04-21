@@ -6,7 +6,7 @@ Home Assistant
 ESPHome
 ESPHome-flasher
 node-red
-MQTT
+MQTT - https://docs.arduino.cc/tutorials/uno-wifi-rev2/uno-wifi-r2-mqtt-device-to-device
 Arduino IDE
 Docker
 
