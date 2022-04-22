@@ -22,3 +22,5 @@ Docker
 RF Comms: https://jfrog.com/connect/post/nrf24-vs-lora-for-wireless-communication-between-iot-devices/
 
 ## Resources
+
+Using the Arduino IDE with ESP32 boards: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
