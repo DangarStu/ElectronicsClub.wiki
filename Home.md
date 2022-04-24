@@ -6,7 +6,8 @@ Home Assistant
 
 ESPHome
 
-ESPHome-flasher
+ESPHome-flasher - https://github.com/esphome/esphome-flasher
+For some reason ESPHome fails to flash a card with a new image the first time. This utility can be used to write the .bin file directly to the ESP32.
 
 node-red - https://www.youtube.com/watch?v=GeN7g4bdHiM
 
