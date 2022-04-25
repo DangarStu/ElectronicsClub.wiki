@@ -20,6 +20,7 @@ Docker
 
 ## Hardware
 4G Modem: https://www.mwave.com.au/product/teltonika-rut240-industrial-4g-lte-wireless-router-with-wifi-ac21176
+
 RF Comms: https://jfrog.com/connect/post/nrf24-vs-lora-for-wireless-communication-between-iot-devices/
 
 ## Resources
