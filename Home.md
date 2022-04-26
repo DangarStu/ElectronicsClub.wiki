@@ -2,9 +2,9 @@
 
 ## Software
 
-Home Assistant
+Home Assistant - https://www.home-assistant.io/docs/ Home Assistant provides an interface to bring together all the IoT devices and add dashboards and notifications among other things.
 
-ESPHome
+ESPHome - https://esphome.io/ Used to configure and flash ESP32 boards
 
 ESPHome-flasher - https://github.com/esphome/esphome-flasher
 For some reason ESPHome fails to flash a card with a new image the first time. This utility can be used to write the .bin file directly to the ESP32.
