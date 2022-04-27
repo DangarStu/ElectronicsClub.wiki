@@ -25,4 +25,6 @@ RF Comms: https://jfrog.com/connect/post/nrf24-vs-lora-for-wireless-communicatio
 
 ## Resources
 
-Using the Arduino IDE with ESP32 boards: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+Using the Arduino IDE with ESP32 boards - https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
+Measuring voltage with an Arduino and a voltage divider - https://startingelectronics.org/articles/arduino/measuring-voltage-with-arduino/
