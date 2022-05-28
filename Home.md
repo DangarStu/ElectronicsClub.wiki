@@ -1,5 +1,16 @@
 # Welcome to the ElectronicsClub wiki!
 
+## Features
+
+The base features for the YachtBox device are:
+
+1. Voltage: Ability to measure voltages for battery monitoring. There should be three voltage dividers to support this. Each voltage divider has a dip switch to select between 12 or 24 volts.
+
+2. Continuity: Our primary use case for this is bilge alarms. This is a float switch that sits above the bilge. Another use case would be things like magnetic reed switches on doors for a security alarm.
+
+3. Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (presumably current draw will go up with extra resistance). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
+
+
 ## Software
 
 Home Assistant - https://www.home-assistant.io/docs/ Home Assistant provides an interface to bring together all the IoT devices and add dashboards and notifications among other things.
