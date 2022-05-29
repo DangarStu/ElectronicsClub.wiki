@@ -13,6 +13,8 @@ The base features for the YachtBox device are:
 
 ## Software
 
+Signal K - https://signalk.org/ Signal K is a standard for data sharing in a marine environment. It provides a gateway between NMEA data and a PC.
+ 
 Home Assistant - https://www.home-assistant.io/docs/ Home Assistant provides an interface to bring together all the IoT devices and add dashboards and notifications among other things.
 
 ESPHome - https://esphome.io/ Used to configure and flash ESP32 boards
