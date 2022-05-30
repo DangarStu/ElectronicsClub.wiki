@@ -10,6 +10,9 @@ The base features for the YachtBox device are:
 
 3. Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (presumably current draw will go up with extra resistance). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
 
+## Victron Connect 
+
+https://pysselilivet.blogspot.com/2021/02/victron-vedirect-with-raspberry.html
 
 ## Software
 
