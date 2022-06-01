@@ -17,6 +17,8 @@ https://pysselilivet.blogspot.com/2021/02/victron-vedirect-with-raspberry.html
 ## Software
 
 Signal K - https://signalk.org/ Signal K is a standard for data sharing in a marine environment. It provides a gateway between NMEA data and a PC.
+
+Signal K and ESP32 - https://github.com/SignalK/SensESP
  
 Home Assistant - https://www.home-assistant.io/docs/ Home Assistant provides an interface to bring together all the IoT devices and add dashboards and notifications among other things.
 
