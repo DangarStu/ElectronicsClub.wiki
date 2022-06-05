@@ -34,6 +34,9 @@ MQTT - https://docs.arduino.cc/tutorials/uno-wifi-rev2/uno-wifi-r2-mqtt-device-t
 Arduino IDE - https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
 ## Hardware
+
+ESP32 with marine power and NMEA connectivity. https://hatlabs.fi/product/sailor-hat-with-esp32/?v=6cc98ba2045f
+
 4G Modem: https://www.mwave.com.au/product/teltonika-rut240-industrial-4g-lte-wireless-router-with-wifi-ac21176
 
 RF Comms: https://jfrog.com/connect/post/nrf24-vs-lora-for-wireless-communication-between-iot-devices/
