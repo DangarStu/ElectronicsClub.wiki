@@ -16,9 +16,8 @@ Current monitoring: This can be used for bilge pumps to monitor how often they a
 
 The device should monitor all of the configured voltages, currents and continuities and send them to either a server or point-to-point device. 
 
-Point-to-point has the advantages of working anywhere in the world, a rare requirement admittedly.
-
-A server allows multiple people to subscribe to the data stream/ alerts and can be viewed and received on any computer or personal device.
+1. Point-to-point has the advantages of working anywhere in the world, a rare requirement admittedly.
+2. A server allows multiple people to subscribe to the data stream/ alerts and can be viewed and received on any computer or personal device.
 
 There are many mechanism for transmitting data from the device to the server. These include:
 
