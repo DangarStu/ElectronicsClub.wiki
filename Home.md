@@ -1,14 +1,34 @@
 # Welcome to the ElectronicsClub wiki!
 
-## Features
+## Requirements
 
-The base features for the YachtBox device are:
+The main goal of this project is to drunk nice booze and talk to our mates. In addition to this we hope to make a hardware device that can be installed into everything from a small tinny with no battery or rain protection to a large motor cruiser with a dry cabin and 1KW of solar. Boats with 1.1KW of solar are currently out of scope.
 
-1. Voltage: Ability to measure voltages for battery monitoring. There should be three voltage dividers to support this. Each voltage divider has a dip switch to select between 12 or 24 volts.
+It is the purpose of the device to protect the boat from harm. For example, by monitoring the boat's battery banks and sending an alert to the owner when the battery gets below a configured voltage you he or she can be sure that the fridge never turns off and the beer gets warm. This can also be useful to ensure that the bilge pump remain operating and the boat doesn't sink.
 
-2. Continuity: Our primary use case for this is bilge alarms. This is a float switch that sits above the bilge. Another use case would be things like magnetic reed switches on doors for a security alarm.
+There should be three voltage dividers to support this. Each voltage divider has a dip switch to select between 12 or 24 volts.
 
-3. Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (presumably current draw will go up with extra resistance). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
+In addition to measuring the voltage of at least three battery banks the system much also be able to measure continuity and current.
+
+Continuity: Our primary use case for this is bilge alarms. This is a float switch that sits above the bilge. Another use case would be things like magnetic reed switches on doors for a security alarm.
+
+Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (presumably current draw will go up with extra resistance). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
+
+The device should monitor all of the configured voltages, currents and continuities and send them to either a server or point-to-point device. 
+
+Point-to-point has the advantages of working anywhere in the world, a rare requirement admittedly.
+
+A server allows multiple people to subscribe to the data stream/ alerts and can be viewed and received on any computer or personal device.
+
+There are many mechanism for transmitting data from the device to the server. These include:
+
+WIFI
+
+GSM/LTE
+
+LoRa (or other point-to-point radio devices/protocols)
+
+
 
 ## Victron Connect 
 
