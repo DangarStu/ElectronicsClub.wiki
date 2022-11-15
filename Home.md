@@ -22,12 +22,10 @@ A server allows multiple people to subscribe to the data stream/ alerts and can 
 
 There are many mechanism for transmitting data from the device to the server. These include:
 
-WIFI
-
-GSM/LTE
-
-LoRa (or other point-to-point radio devices/protocols)
-
+1. WIFI
+2. GSM/LTE
+3. LoRa 
+4. SigFox
 
 
 ## Victron Connect 
