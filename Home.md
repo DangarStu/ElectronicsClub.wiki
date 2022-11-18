@@ -6,7 +6,7 @@ The main goal of this project is to drink wine with our mates. In addition to th
 
 It is the purpose of the device to protect the boat from harm. For example, by monitoring the boat's battery banks and sending an alert to the owner when the battery gets below a configured voltage you he or she can be sure that the fridge never turns off and the beer gets warm. This can also be useful to ensure that the bilge pump remain operating and the boat doesn't sink.
 
-There should be three voltage dividers to support this. Each voltage divider has a dip switch to select between 12 or 24 volts.
+The device should have the ability to monitor at least three battery banks. Each monitor circuit voltage divider should have a dip switch to select between 12 or 24 volts.
 
 In addition to measuring the voltage of up to three battery banks the system much also be able to measure continuity and current.
 
