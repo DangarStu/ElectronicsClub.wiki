@@ -32,7 +32,7 @@ There are many mechanism for transmitting data from the device to the server. Th
 1. WIFI - Perhaps connected to a standard LTE modem. - https://wisemarket.com.au/collection/accessories/internet-devices/telstra-4gx-usb-modem
 2. GSM/LTE - https://docs.particle.io/boron/
 3. LoRa - https://core-electronics.com.au/rfm69hcw-wireless-transceiver-915mhz.html
-4. SigFox - https://www.sigfox.com/en/sigfox-story
+4. SigFox - https://thinxtra.com/iot-connectivity/access-station-micro/
 
 If LTE is used to send the notifications point-to-point to the user, this can either be through SMS messages or IP based services such as Pushover and Twilio. Pushover and its ilk use and app where Twilio will send an SMS to the user. All three methods have various advantages and disadvantages:
 
