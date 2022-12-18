@@ -11,34 +11,39 @@ The device should have the ability to monitor at least three battery banks. Each
 In addition to measuring the voltage of up to three battery banks the system much also be able to measure continuity and current.
 
 1. Continuity: Our primary use case for this is bilge alarms. This is a float switch that sits above the bilge. Another use case would be things like magnetic reed switches on doors for a security alarm.
-2. Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (presumably current draw will go up with extra resistance). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
-3. Geofencing: Boats often disappear. Sometimes through theft but mostly through dragged anchors and broken mooring lines. 
+2. Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (current draw will go up with the extra resistance of a blockage to the point where a complete blockage will often blow the fuse). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
+3. Geofencing: Boats occasionaly disappear. Sometimes through theft, but mostly through dragged anchors and broken mooring lines. A notification should be sent when the boat moves out of a defined radius.
 
 The device should monitor all of the configured voltages, currents and continuities and send them to either a server or point-to-point device. 
 
 1. Point-to-point has the advantages of working anywhere in the world, a rare requirement admittedly.
 2. A server allows multiple people to subscribe to the data stream/ alerts and can be viewed and received on any computer or personal device.
 
-The device should communicate to the owner any information on the about three metrics to their phone as an alert.
+Regardless of how the notifications are delivered, they should all be sent to the owner's phone as an alert.
 
 There are many mechanism for transmitting data from the device to the server. These include:
 
-1. WIFI
-2. GSM/LTE
-3. LoRa 
-4. SigFox
+1. WIFI - Perhaps connected to a standard LTE modem.
+2. GSM/LTE - https://docs.particle.io/boron/
+3. LoRa - https://core-electronics.com.au/rfm69hcw-wireless-transceiver-915mhz.html
+4. SigFox - https://www.sigfox.com/en/sigfox-story
 
+If LTE is used to send the notifications point-to-point to the user, this can either be through SMS messages or IP based services such as Pushover and Twilio. Pushover and its ilk use and app where Twilio will send an SMS to the user. All three methods have various advantages and disadvantages:
 
-## Victron Connect 
+1. Raw SMS: Requires wiring an LTE modem and learning how to send SMS messages directly. The advantage is no other intermediary service is requried.
+2. Internet SMS: Requires wiring and configuring an internet gateway. The advantage of systems like Twilio is that it will work with any form of access to the internet.
+3. Internet-based messaging system: Requires wiring and configuring an internet gateway. The advantage of systems like Pushover is that they provide extra functionality such as message priorities, grouping by apps etc.
 
-https://pysselilivet.blogspot.com/2021/02/victron-vedirect-with-raspberry.html
+## Hardware
+
+The hardware to impelment this system on is most likely ESP32, but any microcontroller that can be powered by a lithium battery and a small solar cell would be suitable. ESP32 is favoured due to excellent sensor library support in the form of SensESP (https://github.com/SignalK/SensESP) and build in WIFI. The Sailor Hat ESP32 board ([SH-ESP32](https://hatlabs.fi/product/sailor-hat-with-esp32/)) also has 8-26V input and CAN-BUS (NMEA) support making it highly appealing.
+
+The hardware module to use to provide network connectivity is unknown. Current development is around sending messages over an internet connection in a WIFI-connected lab environment.
 
 ## Software
 
-Signal K - https://signalk.org/ Signal K is a standard for data sharing in a marine environment. It provides a gateway between NMEA data and a PC.
+Signal K - https://signalk.org/ Signal K is a standard for data sharing in a marine environment. It provides a gateway between NMEA data and a PC. Signal K is exceptional for large boats that can have a permenantly-powerd Raspberry Pi but not practically for small boats such as commuter tinnys.
 
-Signal K and ESP32 - https://github.com/SignalK/SensESP
- 
 Home Assistant - https://www.home-assistant.io/docs/ Home Assistant provides an interface to bring together all the IoT devices and add dashboards and notifications among other things.
 
 ESPHome - https://esphome.io/ Used to configure and flash ESP32 boards
@@ -52,9 +57,11 @@ MQTT - https://docs.arduino.cc/tutorials/uno-wifi-rev2/uno-wifi-r2-mqtt-device-t
 
 Arduino IDE - https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
-## Hardware
+## Victron Connect 
 
-ESP32 with marine power and NMEA connectivity. https://hatlabs.fi/product/sailor-hat-with-esp32/?v=6cc98ba2045f
+https://pysselilivet.blogspot.com/2021/02/victron-vedirect-with-raspberry.html
+
+## Other Hardware
 
 4G Modem: https://www.mwave.com.au/product/teltonika-rut240-industrial-4g-lte-wireless-router-with-wifi-ac21176
 
