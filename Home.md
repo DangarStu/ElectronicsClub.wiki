@@ -12,11 +12,14 @@ In addition to measuring the voltage of up to three battery banks the system muc
 
 1. Continuity: Our primary use case for this is bilge alarms. This is a float switch that sits above the bilge. Another use case would be things like magnetic reed switches on doors for a security alarm.
 2. Current monitoring: This can be used for bilge pumps to monitor how often they are coming on to monitor leaks as well as seeing if the bilge pump is failing or blocked up with debris (presumably current draw will go up with extra resistance). I can see the need to monitor ten or more circuits for current draw to better manage things like networking, refridgeration, AIS etc that are always on. Current monitoring can also be used to monitor current coming is such as from a solar array.
+3. Geofencing: Boats often disappear. Sometimes through theft but mostly through dragged anchors and broken mooring lines. 
 
 The device should monitor all of the configured voltages, currents and continuities and send them to either a server or point-to-point device. 
 
 1. Point-to-point has the advantages of working anywhere in the world, a rare requirement admittedly.
 2. A server allows multiple people to subscribe to the data stream/ alerts and can be viewed and received on any computer or personal device.
+
+The device should communicate to the owner any information on the about three metrics to their phone as an alert.
 
 There are many mechanism for transmitting data from the device to the server. These include:
 
