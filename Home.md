@@ -22,6 +22,10 @@ The device should monitor all of the configured voltages, currents and continuit
 1. Point-to-point has the advantages of working anywhere in the world, a rare requirement admittedly.
 2. A server allows multiple people to subscribe to the data stream/ alerts and can be viewed and received on any computer or personal device.
 
+There are two main classes of data the system must handle.
+1. General monitoring: This is historical data of battery voltages, boat location, bilge pump duty cycle etc.
+2. Alerts: These are push notifications when the battery voltage drops below a certain level, the bilge pump stays on for more than a certain amount of time or the boat leaves its defined geofence.
+
 Regardless of how the notifications are delivered, they should all be sent to the owner's phone as an alert.
 
 There are many mechanism for transmitting data from the device to the server. These include:
