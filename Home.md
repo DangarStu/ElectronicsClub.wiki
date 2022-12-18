@@ -23,7 +23,7 @@ Regardless of how the notifications are delivered, they should all be sent to th
 
 There are many mechanism for transmitting data from the device to the server. These include:
 
-1. WIFI - Perhaps connected to a standard LTE modem.
+1. WIFI - Perhaps connected to a standard LTE modem. - https://wisemarket.com.au/collection/accessories/internet-devices/telstra-4gx-usb-modem
 2. GSM/LTE - https://docs.particle.io/boron/
 3. LoRa - https://core-electronics.com.au/rfm69hcw-wireless-transceiver-915mhz.html
 4. SigFox - https://www.sigfox.com/en/sigfox-story
